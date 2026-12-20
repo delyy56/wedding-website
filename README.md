@@ -15,6 +15,9 @@ Ouvrir `index.html` dans un navigateur, ou servir le dossier avec n'importe quel
 - **Comportements** (animations, carrousel, menu mobile) : `js/scripts.min.js`
 - **Images** : `img/` (logos dans `img/logo/`, photos des témoins dans `img/temoins/`, galerie dans `img/eng_pics/`)
 - **Icônes du site** (onglet, téléphone) : `favicon*`, `apple-touch-icon.png`, `android-chrome-*.png`, `mstile-150x150.png`
+- **QR code vers le site** : `img/qr-code-site.png`
+- **Faire-part (version finale)** : `faire-part/` — `recto.html` et `verso.html` (format A5, ouvrables dans un navigateur), aperçus `recto.png` et `verso.png`, et le QR code aux couleurs du faire-part `qr-code-bordeaux.png`.
+  La source de travail reste le canevas « Faire-part Alice & Grégoire » sur claude.ai : en cas de modification, régénérer ces fichiers.
 
 ### Ajouter une photo à la galerie « À bientôt »
 
