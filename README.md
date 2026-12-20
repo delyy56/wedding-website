@@ -17,6 +17,7 @@ Ouvrir `index.html` dans un navigateur, ou servir le dossier avec n'importe quel
 - **Icônes du site** (onglet, téléphone) : `favicon*`, `apple-touch-icon.png`, `android-chrome-*.png`, `mstile-150x150.png`
 - **QR code vers le site** : `img/qr-code-site.png`
 - **Faire-part (version finale)** : `faire-part/` — `recto.html` et `verso.html` (format A5, ouvrables dans un navigateur), aperçus `recto.png` et `verso.png`, et le QR code aux couleurs du faire-part `qr-code-bordeaux.png`.
+  Pour imprimer à la maison en A6 : `impression-a6-sur-a4.pdf` (une feuille A4 paysage, recto et verso côte à côte, à imprimer à 100 % sur une seule face, couper aux traits de coupe puis plier au repère pointillé). Source : `impression-a6-sur-a4.html`, aperçu : `impression-a6-sur-a4.png`.
   La source de travail reste le canevas « Faire-part Alice & Grégoire » sur claude.ai : en cas de modification, régénérer ces fichiers.
 
 ### Ajouter une photo à la galerie « À bientôt »
